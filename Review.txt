@@ -4,7 +4,7 @@ Date/Time: 2026-09-26 12:55:19
 Customer ID: 8421
 Name: Satyam
 Address: C-2/2,H no. 2
-Phone No: 7077205770
+Phone No: 7XXXXXXXX
 Room No: 898
 Room Type: 2 Bed Ac
 Check-In: 2026-04-3
@@ -16,7 +16,7 @@ Room Cost per Night: Rs.5000
 --- Payment Record ---
 Customer ID: 8421
 Name: Satyam
-Mobile No: 7077205770
+Mobile No: 7XXXXXXXXX
 Address: C-2/2,H no. 2
 Check-In: 2026-04-3
 Check-Out: 2026-04-7
